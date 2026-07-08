@@ -154,7 +154,8 @@ The trained model successfully identifies toxic comments with high accuracy and 
 
 ## Home Page
 
-(Add screenshot here)
+<img width="1502" height="867" alt="image" src="https://github.com/user-attachments/assets/7792b427-94e4-48f5-8d99-90817b37b3bd" />
+
 
 ---
 
